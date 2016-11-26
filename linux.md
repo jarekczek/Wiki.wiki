@@ -79,3 +79,7 @@ dpkg-reconfigure exim4-config: internet site, mbox, don’t split conf
 Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 
 `update-exim4.conf && exim -bd -d` - uruchomienie w forgroundzie
+
+##mdadm raid##
+
+`mdadm --detail /dev/md0`
