@@ -73,8 +73,8 @@ dpkg-reconfigure exim4-config: internet site, mbox, don’t split conf
 
 /etc/exim4/exim4.conf.localmacros:
 
-# zezwól na relay, jeżeli połączył się z adresu:
-MAIN_RELAY_NETS = x.x.x.x : y.y.y.y
+    # zezwól na relay, jeżeli połączył się z adresu:
+    MAIN_RELAY_NETS = x.x.x.x : y.y.y.y
 
 Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 
