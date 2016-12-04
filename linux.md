@@ -59,8 +59,9 @@ do crona dopisać:
 
 ##SVN##
 
-svn create katalog
-vi katalog/conf/svnserve.conf - anon-access=write
+    svn create katalog
+    vi katalog/conf/svnserve.conf - anon-access=write
+     svnserve -d --foreground -r .
 
 ##bonsoft.nazwa.pl##
 
