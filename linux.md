@@ -52,6 +52,26 @@ dkpg-reconfigure exim4-config
 
 smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego samego
 
+##PXE network boot (bootp)##
+
+1. `apt-get install bootpd tftpd-hpa tftp-hpa`
+1. `vi /etc/bootptab`
+  bf - ścieżka do obrazu pxelinux.0 (konieczne 2 slashe na początku, bo tftpd wymaga ścieżek absolutnych, ip - dla klienta, sa - adres serwera tftp, ha - mac klienta
+  
+       client:\
+       bf=//tftpboot/pxelinux.0:\
+       ip=192.168.33.235:\
+       sm=255.255.255.0:\
+       sa=192.168.33.35:\
+       ha=0008545419cb
+  
+  Po edycji tego pliku nie trzeba robić nic specjalnego, bootpd sam się odświeża.
+
+1. `bootpd`
+1. `/etc/init.d/tftpd stop` serwis backgroundowy ma problemy z dostarczaniem odpowiedzi
+1. `in.tftpd -L` - zawsze serwuje root, można ewentualnie ograniczyć prefiksy ścieżek przez parametry _directory_
+1. na serwerze tftpd musi być rozpakowany plik obrazu z https://www.debian.org/distrib/netinst#netboot . Jak próbowałem podrzucić mu clonezilla.iso, to się buntował (Could not boot image: Exec format error (http://ipxe.org/2e008001)). mini.iso tak samo padł.
+
 ##wakeonlan##
 
 do crona dopisać: 
