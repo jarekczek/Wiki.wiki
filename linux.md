@@ -63,6 +63,8 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
        ip=192.168.33.235:\
        sm=255.255.255.0:\
        sa=192.168.33.35:\
+       gw=192.168.33.1:\
+       ds=192.168.33.1:\
        ha=0008545419cb
   
   Po edycji tego pliku nie trzeba robić nic specjalnego, bootpd sam się odświeża.
