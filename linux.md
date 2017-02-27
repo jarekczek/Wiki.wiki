@@ -80,7 +80,7 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
 ##wakeonlan##
 
 do crona dopisać: 
-@reboot root /usr/bin/ethtool -s eth0 wol g
+@reboot root /sbin/ethtool -s eth0 wol g
 
 ##SVN##
 
