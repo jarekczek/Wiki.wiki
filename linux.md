@@ -56,9 +56,10 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
 
 1. `apt-get install bootpd tftpd-hpa tftp-hpa`
 1. `vi /etc/bootptab`
-  bf - ścieżka do obrazu pxelinux.0 (konieczne 2 slashe na początku, bo tftpd wymaga ścieżek absolutnych, ip - dla klienta, sa - adres serwera tftp, ha - mac klienta
+  bf - nazwa pliku obrazu, zawsze pxelinux.0, dh - katalog z plikami boot (nic nie daje poprzedzenie go slashem, trzeba mieć mapę dla osiągnięcia ścieżek absolutnych), ip - dla klienta, sa - adres serwera tftp, ha - mac klienta
   
        client:\
+       hd=tftpboot/debian_8_7_1:\
        bf=pxelinux.0:\
        ip=192.168.33.235:\
        sm=255.255.255.0:\
@@ -74,7 +75,7 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
 1. `in.tftpd -L -p --map-file /tftpboot/tftpmap.txt` - zawsze serwuje root, można ewentualnie ograniczyć prefiksy ścieżek przez parametry _directory_
 1. na serwerze tftpd musi być rozpakowany plik obrazu z https://www.debian.org/distrib/netinst#netboot (`netboot.tar.gz`). Jak próbowałem podrzucić mu clonezilla.iso, to się buntował (Could not boot image: Exec format error (http://ipxe.org/2e008001)). mini.iso tak samo padł. netboot.tar.gz musi być na linuxie, bo ma linki.
 1. plik `tftpmap.txt` opisany w `man tftpd` musi przekierowywać żądania na absolutne ścieżki, np.:
-      r .* /tmp/tftpboot/\0
+      r .* /\0
   Dlatego w konfiguracji bootpd nie podawałem żadnej ścieżki - ścieżkami zajmuje się skrypt mapujący.
 
 ##wakeonlan##
