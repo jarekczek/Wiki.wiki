@@ -78,6 +78,22 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
       r .* /\0
   Dlatego w konfiguracji bootpd nie podawałem żadnej ścieżki - ścieżkami zajmuje się skrypt mapujący.
 
+###clonezilla###
+
+W pliku `txt.cfg`:
+
+    label clonezilla
+      kernel clonezilla/live/vmlinuz
+      append initrd=clonezilla/live/initrd.img boot=live union=overlay username=user config components quiet noswap edd=on nomodeset nodmraid noeject locales= keyboard-layouts= ocs_live_run="ocs-live-general" ocs_live_extra_param="" ocs_live_batch=no vga=788 net.ifnames=0  nosplash i915.blacklist=yes radeonhd.blacklist=yes nouveau.blacklist=yes vmwgfx.enable_fbdev=1 fetch=tftp://192.168.33.35/filesystem.squashfs
+
+W mapie tftp:
+
+    #re /tftpboot/clonezilla//syslinux/ldlinux.c32 /tftpboot/clonezilla/syslinux/ldlinux.c32
+    r filesystem. /tftpboot/clonezilla/live/filesystem.
+    re .* /\0
+
+clonezilla muszę wrzucić do głównego udostępnianego folderu.
+
 ##wakeonlan##
 
 do crona dopisać: 
