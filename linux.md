@@ -1,5 +1,5 @@
 
-##świeżo po instalacji debiana##
+## świeżo po instalacji debiana ##
 
 recovery: /etc/sudoers: jarek ALL=(ALL) ALL
 sudo apt-get update
@@ -15,23 +15,23 @@ gcc
 graficzne:
 gnome-commander
 
-##zbar##
+## zbar ##
 sudo apt-get install libmagickwand-dev
 sudo apt-get install xmlto
 ./configure --without-gtk --without-qt --without-python
 
-##pbntools##
+## pbntools ##
 sudo apt-get remove libgcj10
 sudo apt-get install sun-java6-jre gawk curl
 
-##vi##
+## vi ##
 
 - `u` undo
 - `/searchterm`
 - `:s/what/replacement/` (`n` - next, `N` - previous)
 - `:%s/what/replacement/gc` (`g` for global, `c` for confirm)
 
-##cups lexmarkz600##
+## cups lexmarkz600 ##
 rozpakować drivery i zainstalować oba pliki deb
 pakiety samba cups libstdc++5 lynx usbutils
 lynx localhost:631 - dodać drukarkę koniecznie ze sterownikiem z600
@@ -44,7 +44,7 @@ net use \\192.168.56.101\lexmark_z600_series /user:jarek
 drukować przez sambę
 czasem są problemy, że użytkownik dostępowy nie ma prawa zapisywać do spool directory i tworzą się tam pliki zerowe
 
-##exim4##
+## exim4 ##
 
 dkpg-reconfigure exim4-config
 
@@ -52,7 +52,7 @@ dkpg-reconfigure exim4-config
 
 smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego samego
 
-##PXE network boot (bootp)##
+## PXE network boot (bootp) ##
 
 1. `apt-get install bootpd tftpd-hpa tftp-hpa`
 1. `vi /etc/bootptab`
@@ -78,7 +78,7 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
       r .* /\0
   Dlatego w konfiguracji bootpd nie podawałem żadnej ścieżki - ścieżkami zajmuje się skrypt mapujący.
 
-###clonezilla###
+### clonezilla ###
 
 W pliku `txt.cfg`:
 
@@ -94,18 +94,18 @@ W mapie tftp:
 
 clonezilla muszę wrzucić do głównego udostępnianego folderu.
 
-##wakeonlan##
+## wakeonlan ##
 
 do crona dopisać: 
 @reboot root /sbin/ethtool -s eth0 wol g
 
-##SVN##
+## SVN ##
 
     svn create katalog
     vi katalog/conf/svnserve.conf - anon-access=write
      svnserve -d --foreground -r .
 
-##bonsoft.nazwa.pl##
+## bonsoft.nazwa.pl ##
 
 apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils
 
@@ -123,6 +123,6 @@ Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 
 `update-exim4.conf && exim -bd -d` - uruchomienie w forgroundzie
 
-##mdadm raid##
+## mdadm raid ##
 
 `mdadm --detail /dev/md0`
