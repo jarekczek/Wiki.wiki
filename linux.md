@@ -49,6 +49,7 @@ czasem są problemy, że użytkownik dostępowy nie ma prawa zapisywać do spool
 dkpg-reconfigure exim4-config
 
 /etc/exim4: update-exim4.conf.conf passwd.client
+`exim -qf` force queue run
 
 smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego samego
 
