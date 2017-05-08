@@ -120,6 +120,8 @@ dpkg-reconfigure exim4-config: internet site, mbox, don’t split conf
     # zezwól na relay, jeżeli połączył się z adresu:
     MAIN_RELAY_NETS = x.x.x.x : y.y.y.y
 
+`~/.bashrc`: wypisać ip z SSH_CLIENT
+
 Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 
 `update-exim4.conf && exim -bd -d` - uruchomienie w forgroundzie
