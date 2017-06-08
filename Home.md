@@ -1,4 +1,5 @@
 Jarekczek Wiki
 
-[[linux]]
-[[svn]]
+* [[linux]]
+* [[mysql]]
+* [[svn]]
