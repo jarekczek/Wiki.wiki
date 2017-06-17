@@ -9,3 +9,5 @@
     --timestampings (-N) - nadpisuje, gdy nowsze lub większe
     --continue (-c)    --directory-prefix= (-P - output directory)       -O xxx (output file)
     -e robots=off
+
+- `-U,  --user-agent=AGENT` identyfikuje się jako AGENT zamiast Wget/WERSJA.
