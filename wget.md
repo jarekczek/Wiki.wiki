@@ -11,3 +11,4 @@
     -e robots=off
 
 - `-U,  --user-agent=AGENT` identyfikuje się jako AGENT zamiast Wget/WERSJA.
+- `-v --verbose`
