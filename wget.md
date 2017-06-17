@@ -10,5 +10,7 @@
     --continue (-c)    --directory-prefix= (-P - output directory)       -O xxx (output file)
     -e robots=off
 
+- `--header=name:value`
+- `-q --quiet` disable progres bar
 - `-U,  --user-agent=AGENT` identyfikuje się jako AGENT zamiast Wget/WERSJA.
 - `-v --verbose`
