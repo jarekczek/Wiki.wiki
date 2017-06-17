@@ -1,0 +1,11 @@
+    --page-requisites (-p)
+    --force-html (-F)
+    --no-directories (-nd)
+    --html-extension (-E)
+    --convert-links (-k)
+    -q -r -l 1 -w 1 --random-wait -I /katalog/podkat
+    --no-clobber (-nc) - powtórzone pliki nie będą dublowane jako .1, .2 itd.
+    --server-response (-S) show headers
+    --timestampings (-N) - nadpisuje, gdy nowsze lub większe
+    --continue (-c)    --directory-prefix= (-P - output directory)       -O xxx (output file)
+    -e robots=off
