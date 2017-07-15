@@ -11,6 +11,11 @@
     -e robots=off
 
 - `--header=name:value`
+- `--no-check-certificate`
 - `-q --quiet` disable progres bar
 - `-U,  --user-agent=AGENT` identyfikuje się jako AGENT zamiast Wget/WERSJA.
 - `-v --verbose`
+
+## Typical usage
+
+    wget -p -nd -E -k -q -r -l 1 -w 1 --random-wait -nc -N --no-check-certificate
