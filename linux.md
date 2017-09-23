@@ -108,7 +108,7 @@ do crona dopisać:
 
 ## bonsoft.nazwa.pl ##
 
-apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils emacs screen
+apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils emacs screen man
 
 sysv-rc-conf - wyłączam apache2, sendmail na 2 3 4 5
 
