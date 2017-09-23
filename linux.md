@@ -108,11 +108,13 @@ do crona dopisać:
 
 ## bonsoft.nazwa.pl ##
 
-apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils
+apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils emacs screen
 
 sysv-rc-conf - wyłączam apache2, sendmail na 2 3 4 5
 
 dpkg-reconfigure exim4-config: internet site, mbox, don’t split conf
+  local interfaces: '0.0.0.0.nrportu'
+  root and postmaster mail recipient: root?
   (to zapisuje do /etc/exim4/update-exim4.conf.conf)
 
 /etc/exim4/exim4.conf.localmacros:
