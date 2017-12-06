@@ -18,4 +18,4 @@
 
 ## Typical usage
 
-    wget -p -nd -E -k -q -r -l 1 -w 1 --random-wait -nc -N --no-check-certificate
+    wget -p -nd -E -k -q -r -l 1 -w 1 --random-wait -nc --no-check-certificate
