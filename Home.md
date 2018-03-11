@@ -1,5 +1,6 @@
 Jarekczek Wiki
 
+* [[emacs]]
 * [[gradle]]
 * [[groovy]]
 * [[linux]]
