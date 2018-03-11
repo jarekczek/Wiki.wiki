@@ -1,5 +1,6 @@
-`C-x o` other window (`F6`)
-`C-x C-f` find file
-`C-y` paste
-`M-w` copy
-`ediff-buffers`
+- `C-x k <enter>` close buffer (`C-F4`)
+- `C-x o` other window (`F6`)
+- `C-x C-f` find file
+- `C-y` paste
+- `M-w` copy
+- `ediff-buffers`
