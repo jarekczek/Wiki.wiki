@@ -33,7 +33,7 @@ sudo apt-get install sun-java6-jre gawk curl
 
 ## badblocks ##
 
-`badblocks -c 1000 -s -wt random /dev/sdb` - niszczy zawartość dysku
+`badblocks -c 1000 -s -vwt random /dev/sdb` - niszczy zawartość dysku
 
 ## cups lexmarkz600 ##
 rozpakować drivery i zainstalować oba pliki deb
