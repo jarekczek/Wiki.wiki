@@ -135,3 +135,16 @@ Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 ## mdadm raid ##
 
 `mdadm --detail /dev/md0`
+
+## mount disk from image file ##
+
+source: https://major.io/2010/12/14/mounting-a-raw-partition-file-made-with-dd-or-dd_rescue-in-linux/
+
+    dd if=/dev/sda of=file.img
+    file file.img
+    fdisk -l file.img
+    # 512 * 63 = 32256
+    # mount -o ro,loop,offset=32256 harddrive.img /mnt/loop
+    # or create a loop device
+    losetup --offset 32256 /dev/loop2 harddrive.img
+    fsck /dev/loop2
