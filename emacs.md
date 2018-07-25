@@ -1,6 +1,15 @@
+- `C-g` ESC
+- `C-c C-o` org-open-at-point pójście za linkiem orga
+- `C-h b` describe-bindings pokazuje wszystkie skróty klawiaturowe bieżącego bufora
+- `C-h c` describe-key-briefly
+- `C-h f` describe-function
+- `C-x ->` next buffer
 - `C-x k <enter>` close buffer (`C-F4`)
 - `C-x o` other window (`F6`)
+- `C-x r l` bookmark-bmenu-list
 - `C-x C-f` find file
 - `C-y` paste
+- `M-!` shell-command (można zakończyć znakiem & i wtedy w tle)
+- `M-&` async-shell-command
 - `M-w` copy
 - `ediff-buffers`
