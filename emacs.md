@@ -17,12 +17,19 @@
 - `M-g g` goto-line
 - `M-w` copy
 - `apropos`
+- `describe-coding-system`
 - `ediff-buffers`
+- `ffap` find file at point (better than find-file-at-point)
 
 My shortcuts:
 
+- `C-SPC` set-mark-command
+- `C-.` find-tag
 - `C-0` goto-bookmark-0
+- `C-c f` - print-buffer-file-name
 - `C-c m` switch-to-messages-buffer
+- `C-x C-SPC` pop-global-mark
+- `C-x C-x` exchange-point-and-mark
 - `C-z` undo
 - `C-S-0` set-bookmark-0
 - `tag-dir` ctags for directory
