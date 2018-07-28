@@ -14,11 +14,15 @@
 - `M-!` shell-command (można zakończyć znakiem & i wtedy w tle)
 - `M-&` async-shell-command
 - `M-:` eval-expression
+- `M-g g` goto-line
 - `M-w` copy
 - `apropos`
 - `ediff-buffers`
 
 My shortcuts:
 
+- `C-0` goto-bookmark-0
 - `C-c m` switch-to-messages-buffer
 - `C-z` undo
+- `C-S-0` set-bookmark-0
+- `tag-dir` ctags for directory
