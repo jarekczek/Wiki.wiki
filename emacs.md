@@ -20,6 +20,7 @@
 - `describe-coding-system`
 - `ediff-buffers`
 - `ffap` find file at point (better than find-file-at-point)
+- `set-buffer-file-coding-system`
 
 My shortcuts:
 
