@@ -4,6 +4,7 @@
 - `C-h c` describe-key-briefly
 - `C-h f` describe-function
 - `C-s` isearch-forward
+- `C-u C-SPC` set-mark-command with prefix - pops mark and goes to recent location
 - `C-x C-b` ibuffer lista otwartych plików
 - `C-x ->` next buffer
 - `C-x k <enter>` close buffer (`C-F4`)
