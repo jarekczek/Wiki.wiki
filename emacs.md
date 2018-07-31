@@ -24,7 +24,7 @@
 - `ediff-buffers`
 - `ffap` find file at point (better than find-file-at-point)
 - `set-buffer-file-coding-system`
-- `vc-next-action` commit
+- `vc-next-action` commit, C-c C-c to finish log message
 
 ## My shortcuts ##
 
