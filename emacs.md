@@ -1,3 +1,5 @@
+# Shortcuts #
+
 - `C-g` ESC
 - `C-c C-o` org-open-at-point pójście za linkiem orga
 - `C-h b` describe-bindings pokazuje wszystkie skróty klawiaturowe bieżącego bufora
@@ -23,7 +25,7 @@
 - `ffap` find file at point (better than find-file-at-point)
 - `set-buffer-file-coding-system`
 
-My shortcuts:
+## My shortcuts ##
 
 - `C-SPC` set-mark-command
 - `C-.` find-tag
@@ -35,3 +37,7 @@ My shortcuts:
 - `C-z` undo
 - `C-S-0` set-bookmark-0
 - `tag-dir` ctags for directory
+
+# Howto #
+
+*Search in open buffers?* ibuffer, mark buffers with `m`, S-O
