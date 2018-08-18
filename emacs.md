@@ -15,6 +15,7 @@
 - `C-x C-f` find file
 - `C-y` paste
 - `M-!` shell-command (można zakończyć znakiem & i wtedy w tle)
+- `M-%` query-replace
 - `M-&` async-shell-command
 - `M-:` eval-expression
 - `M-g g` goto-line
