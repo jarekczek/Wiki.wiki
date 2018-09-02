@@ -110,9 +110,9 @@ do crona dopisać:
     vi katalog/conf/svnserve.conf - anon-access=write
      svnserve -d --foreground -r .
 
-## bonsoft.nazwa.pl ##
+## bonsoft.nazwa.pl / tiktalik ##
 
-apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils emacs screen man
+apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils emacs screen man sharutils
 
 sysv-rc-conf - wyłączam apache2, sendmail na 2 3 4 5
 
