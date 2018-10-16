@@ -14,6 +14,8 @@
 - `C-x r l` bookmark-bmenu-list
 - `C-x C-f` find file
 - `C-y` paste
+- `M-backtick` menu
+- `M-backtick f s` save as
 - `M-!` shell-command (można zakończyć znakiem & i wtedy w tle)
 - `M-%` query-replace
 - `M-&` async-shell-command
