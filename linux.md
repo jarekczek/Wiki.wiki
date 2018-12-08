@@ -139,6 +139,7 @@ Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 `cat /proc/mdstat`
 `vi /usr/share/doc/mdadm/README.checkarray`
 `/usr/share/mdadm/checkarray --all`
+`cat /sys/block/md0/md/mismatch_cnt`
 
 ## mount disk from image file ##
 
