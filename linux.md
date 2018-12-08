@@ -135,6 +135,7 @@ Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 ## mdadm raid ##
 
 `mdadm --detail /dev/md0`
+`mdadm --assemble /dev/md0 /dev/sdb /dev/sdc`
 
 ## mount disk from image file ##
 
