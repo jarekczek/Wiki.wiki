@@ -153,3 +153,7 @@ source: https://major.io/2010/12/14/mounting-a-raw-partition-file-made-with-dd-o
     # or create a loop device
     losetup --offset 32256 /dev/loop2 harddrive.img
     fsck /dev/loop2
+
+## nmap ##
+
+`nmap -Pn 192.168.16.105 -p22` - port scan, no ping, only port 22
