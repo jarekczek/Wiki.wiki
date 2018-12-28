@@ -157,3 +157,7 @@ source: https://major.io/2010/12/14/mounting-a-raw-partition-file-made-with-dd-o
 ## nmap ##
 
 `nmap -Pn 192.168.16.105 -p22` - port scan, no ping, only port 22
+
+## wpa supplicant ##
+
+`scan_ssid=1` for hidden network in network section
