@@ -5,4 +5,7 @@ Jarekczek Wiki
 * [[groovy]]
 * [[linux]]
 * [[mysql]]
+* [[raspberry]]
 * [[svn]]
+
+Other pages in the right pane (index).
