@@ -1,10 +1,18 @@
-* `touch /ssh` - on boot partition
-* `vi wpa_supplicant.con` - on boot partition
+## Start ##
+
+1. Edit boot partition.
+
+* `touch /ssh`
+* `vi wpa_supplicant.con`
+
+2. Login with ssh as pi raspberry.
+
 * `apt-get install apt-file screen`
+* Change password.
 * `apt-file update`
 * `gpio readall`
 
-## wifi ##
+## Wifi ##
 
 */etc/wpa_supplicant/wpa_supplicant.conf*:
 
