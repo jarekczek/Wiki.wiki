@@ -12,6 +12,11 @@
 * `apt-file update`
 * `gpio readall`
 
+## Camera ##
+
+`sudo modprobe bcm2835-v4l2`
+`zbarcam --nodisplay --prescale=320x240`
+
 ## Wifi ##
 
 */etc/wpa_supplicant/wpa_supplicant.conf*:
