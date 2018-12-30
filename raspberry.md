@@ -14,8 +14,9 @@
 
 ## Camera ##
 
-`sudo modprobe bcm2835-v4l2`
-`zbarcam --nodisplay --prescale=320x240`
+    raspi-config
+    sudo modprobe bcm2835-v4l2
+    zbarcam --nodisplay --prescale=320x240
 
 ## Wifi ##
 
