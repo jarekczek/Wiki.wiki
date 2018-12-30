@@ -19,6 +19,10 @@
     apt-get install zbar-tools
     zbarcam --nodisplay --prescale=320x240
 
+    // don't request buffs here:
+    static int v4l2_probe_iomode (zbar_video_t *vdo)
+
+
 ## Wifi ##
 
 */etc/wpa_supplicant/wpa_supplicant.conf*:
