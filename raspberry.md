@@ -16,6 +16,7 @@
 
     raspi-config
     sudo modprobe bcm2835-v4l2
+    apt-get install zbar-tools
     zbarcam --nodisplay --prescale=320x240
 
 ## Wifi ##
