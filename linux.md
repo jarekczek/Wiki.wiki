@@ -28,6 +28,7 @@ sudo apt-get install sun-java6-jre gawk curl
 
 - `u` undo
 - `/searchterm`
+- `:e xxx` open file (or file browser with .)
 - `:s/what/replacement/` (`n` - next, `N` - previous)
 - `:%s/what/replacement/gc` (`g` for global, `c` for confirm)
 
