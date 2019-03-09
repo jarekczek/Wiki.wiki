@@ -163,7 +163,7 @@ source: https://major.io/2010/12/14/mounting-a-raw-partition-file-made-with-dd-o
 
 ## ps ##
 
-`ps -eo pid,size,cmd` with memory in KB
+`ps -eo pid,rss,cmd` with memory in KB
 
 ## wpa supplicant ##
 
