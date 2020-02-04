@@ -9,7 +9,7 @@ deb http://ftp.pl.debian.org/debian squeeze main contrib non-free
 deb-src http://ftp.pl.debian.org/debian squeeze main contrib non-free
 
 potrzebne pakiety:
-sudo apt-get install dnsutils ngrep nload screen smartmontools smbfs sysv-rc-conf cifs-utils p7zip-full unrar
+sudo apt-get install dnsutils ngrep nload screen smartmontools smbfs sysv-rc-conf cifs-utils p7zip-full unrar ntp
 developerka:
 gcc
 graficzne:
