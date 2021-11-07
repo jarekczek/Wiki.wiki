@@ -9,7 +9,7 @@ deb http://ftp.pl.debian.org/debian squeeze main contrib non-free
 deb-src http://ftp.pl.debian.org/debian squeeze main contrib non-free
 
 potrzebne pakiety:
-sudo apt-get install dnsutils ngrep nload screen smartmontools smbfs sysv-rc-conf cifs-utils p7zip-full unrar ntp
+sudo apt-get install apt-file man dnsutils net-tools ngrep nload screen smartmontools smbfs sysv-rc-conf cifs-utils p7zip-full unrar ntp
 developerka:
 gcc
 graficzne:
@@ -51,7 +51,7 @@ czasem są problemy, że użytkownik dostępowy nie ma prawa zapisywać do spool
 
 ## exim4 ##
 
-dkpg-reconfigure exim4-config
+dpkg-reconfigure exim4-config
 
 /etc/exim4: update-exim4.conf.conf passwd.client
 `exim -qf` force queue run
@@ -115,7 +115,7 @@ do crona dopisać:
 
 ## bonsoft.nazwa.pl / tiktalik ##
 
-apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils emacs screen man sharutils
+apt-get install sysv-rc-conf exim4 mutt apt-file dnsutils emacs screen man sharutils net-tools
 
 sysv-rc-conf - wyłączam apache2, sendmail na 2 3 4 5
 
