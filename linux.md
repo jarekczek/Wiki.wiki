@@ -142,6 +142,9 @@ Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
     iptables -t nat -A POSTROUTING -o $internetInterface -j MASQUERADE
     echo 1 > /proc/sys/net/ipv4/ip_forward
 
+[complex script tldp.org](https://tldp.org/HOWTO/IP-Masquerade-HOWTO/stronger-firewall-examples.html)
+[simple howto tldp.org](https://tldp.org/HOWTO/html_single/Masquerading-Simple-HOWTO/)
+
 ## mdadm raid ##
 
     mdadm --detail /dev/md0
