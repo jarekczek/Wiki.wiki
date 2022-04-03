@@ -1,8 +1,8 @@
 
 ## świeżo po instalacji debiana ##
 
-recovery: /etc/sudoers: jarek ALL=(ALL) ALL
-sudo apt-get update
+    recovery: /etc/sudoers: jarek ALL=(ALL) ALL
+    sudo apt-get update --allow-releaseinfo-change
 
 /etc/apt/sources.list
 deb http://ftp.pl.debian.org/debian squeeze main contrib non-free
