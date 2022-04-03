@@ -135,14 +135,21 @@ Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 
 `update-exim4.conf && exim -bd -d` - uruchomienie w forgroundzie
 
+## masquerade ##
+
+    internetInterface=ethX
+    iptables -F; iptables -t nat -F; iptables -t mangle -F
+    iptables -t nat -A POSTROUTING -o $internetInterface -j MASQUERADE
+    echo 1 > /proc/sys/net/ipv4/ip_forward
+
 ## mdadm raid ##
 
-`mdadm --detail /dev/md0`
-`mdadm --assemble /dev/md0 /dev/sdb /dev/sdc`
-`cat /proc/mdstat`
-`vi /usr/share/doc/mdadm/README.checkarray`
-`/usr/share/mdadm/checkarray --all`
-`cat /sys/block/md0/md/mismatch_cnt`
+    mdadm --detail /dev/md0
+    mdadm --assemble /dev/md0 /dev/sdb /dev/sdc
+    cat /proc/mdstat
+    vi /usr/share/doc/mdadm/README.checkarray
+    /usr/share/mdadm/checkarray --all
+    cat /sys/block/md0/md/mismatch_cnt
 
 ## mount disk from image file ##
 
