@@ -135,6 +135,10 @@ Po każdej konfiguracji: `update-exim4.conf` (nie `conf.conf`! I nie `./`)
 
 `update-exim4.conf && exim -bd -d` - uruchomienie w forgroundzie
 
+## iftop
+
+Network traffic monitoring
+
 ## masquerade ##
 
     internetInterface=ethX
