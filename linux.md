@@ -87,7 +87,29 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
       r .* /\0
   Dlatego w konfiguracji bootpd nie podawałem żadnej ścieżki - ścieżkami zajmuje się skrypt mapujący.
 
-### clonezilla ###
+### Using dhcpd ###
+
+Na bullseye (2022) nie zadziałało mi bootp. Zadziałało przez dhcpd.
+
+1. Zainstalować isc-dhcp-server.
+1. vi /etc/dhcp/dhcpd.conf`
+   - zdefiniować subnet
+   - dodać wpis hosta:
+
+         group {
+           host {
+             hardware ethernet 00:...;
+             filename "/root/bootp/pxelinux.0";
+             fixed-address 192.168.2.7;
+           }
+         }
+
+1. zdefiniować ip: `ip address add 192.168.2.1/24 dev enp6s0`
+1. uruchomić `dhcpd -f -d`
+1. uruchomić `in.tftpd -L -v --user root`
+1. postępy śledzić w `tail -f /var/log/daemon.log` lub `tcpdump -i enp6s0 -A`
+
+## clonezilla ##
 
 W pliku `txt.cfg`:
 
