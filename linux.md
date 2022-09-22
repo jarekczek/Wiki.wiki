@@ -59,7 +59,8 @@ dpkg-reconfigure exim4-config
 
 smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego samego
 
-`exim4 -Mvb 1gieyo-0004p1-WC` - pokaż body danego maila z kolejki
+- `exim4 -Mvb 1gieyo-0004p1-WC` - pokaż body danego maila z kolejki
+- `exim4 -bp` - pokaż kolejkę
 
 ## PXE network boot (bootp) ##
 
