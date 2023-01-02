@@ -61,6 +61,7 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
 
 - `exim4 -Mvb 1gieyo-0004p1-WC` - pokaż body danego maila z kolejki
 - `exim4 -bp | exiqsumm` - pokaż kolejkę, zrób podsumowanie
+- `exim4 -Mrm <messageId>` - usuń maila z kolejki
 - `exiqgrep -r root` - pokaż kolejkę, ale tylko dla adresata root
 - `echo hello | /usr/sbin/exim4 -d xxx@yyy.pl >/tmp/exim.txt 2>&1`
 
