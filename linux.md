@@ -64,6 +64,7 @@ smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego
 - `exim4 -Mrm <messageId>` - usuń maila z kolejki
 - `exiqgrep -r root` - pokaż kolejkę, ale tylko dla adresata root
 - `echo hello | /usr/sbin/exim4 -d xxx@yyy.pl >/tmp/exim.txt 2>&1`
+- `exim -bp | exiqgrep -i | xargs exim -Mrm` clear whole queue
 
 ## PXE network boot (bootp) ##
 
