@@ -3,6 +3,7 @@
 1. Edit boot partition.
 
 * `touch /ssh`
+* userconf.txt: pi:$6$b5EQi4N8aQEEvZqk$Rl1FGECxv5eInua1rpUaGYpXwZ5xFf49IFcBPBwUIzowaWbb5nGdD0GZGl2L4gSmVTzHaQfCvf/JDNvSSMhjF0
 * `vi wpa_supplicant.con`
 
 2. Login with ssh as pi raspberry.
