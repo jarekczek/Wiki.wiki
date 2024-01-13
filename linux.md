@@ -15,6 +15,13 @@ gcc
 graficzne:
 gnome-commander
 
+## dns ##
+
+If dns fails (nothing works, but `curl -v -4 google.pl` works), fix ip6 issue of some routers with:
+
+    resolv.conf:
+      options single-request
+
 ## zbar ##
 sudo apt-get install libmagickwand-dev
 sudo apt-get install xmlto
