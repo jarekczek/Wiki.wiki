@@ -33,7 +33,9 @@ sudo apt-get install sun-java6-jre gawk curl
 
 ## vi ##
 
+- `b` previous word
 - `u` undo
+- `w` next word
 - `/searchterm`
 - `:122` goto line number
 - `:e xxx` open file (or file browser with .)
