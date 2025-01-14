@@ -40,6 +40,7 @@ sudo apt-get install sun-java6-jre gawk curl
 - `:122` goto line number
 - `:e xxx` open file (or file browser with .)
 - `:s/what/replacement/` (`n` - next, `N` - previous)
+- `:set ic`, `:set noic` toggle case sensitivity for search
 - `:%s/what/replacement/gc` (`g` for global, `c` for confirm)
 
 ## badblocks ##
