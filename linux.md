@@ -64,8 +64,10 @@ czasem są problemy, że użytkownik dostępowy nie ma prawa zapisywać do spool
 
 dpkg-reconfigure exim4-config, then choose smarthost for sending through external host
 
-/etc/email-addresses: configure which smarthost account to use as sender
-/etc/exim4: update-exim4.conf.conf passwd.client
+`/etc/email-addresses`: configure which smarthost account to use as sender
+
+`/etc/exim4`: update-exim4.conf.conf passwd.client
+
 `exim -qf` force queue run
 
 smarthost działa tylko na swojej domenie, czyli można tylko wysyłać do niego samego
